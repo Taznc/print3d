@@ -55,6 +55,11 @@ PRESETS: dict[str, Presets] = {
         process="0.20mm Standard @BBL P2S",
         filament="Bambu PLA Basic @BBL P2S",
     ),
+    "p3c-0.4": Presets(
+        machine="Bambu Lab P3C 0.4 nozzle",
+        process="0.20mm Standard @BBL P3C",
+        filament="Bambu PLA Basic @BBL P3C",
+    ),
     "elegoo-cc-0.4": Presets(
         machine="Elegoo Centauri Carbon 0.4 nozzle",
         process="0.20mm Standard @Elegoo CC 0.4 nozzle",

@@ -1,0 +1,8 @@
+Pinned Bambu Studio profiles for Bambu Lab P3C 0.4 mm.
+
+Studio version: 02.09.02.65 (Bambu Lab profile set 02.09.00.89)
+Source tree: BambuStudio_ubuntu24.04-v02.09.02.65 AppImage, resources/profiles/BBL
+Machine: Bambu Lab P3C 0.4 nozzle
+Process: 0.20mm Standard @BBL P3C
+Filament: Bambu PLA Basic @BBL P3C
+Regenerate: BAMBU_PROFILES_ROOT=<studio>/resources/profiles print3d flatten --printer p3c-0.4
